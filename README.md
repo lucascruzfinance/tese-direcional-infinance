@@ -1,10 +1,12 @@
-# 📊 Trainee InFinance 26.1 - Asset Management: Direcional (DIRR3)
+# Tese Direcional (DIRR3): scripts do Trainee InFinance de Asset Management (2026.1)
+
+**[Português](#visão-geral) · [English](#english)**
 
 ## Visão Geral
 
 Este repositório contém os **scripts Python desenvolvidos durante meu Trainee de Asset Management no InFinance (Insper)** no primeiro trimestre de 2026. Os códigos foram utilizados para realizar uma **análise de investimento fundamentalista e técnica sobre Direcional Engenharia (DIRR3)**, uma construtora brasileira listada na B3, explorando aspectos macroeconômicos, competitivos e operacionais da empresa.
 
-## 🎯 Objetivo
+## Objetivo
 
 Desenvolver uma **tese de investimento estruturada** sobre DIRR3 a partir de análises quantitativas e qualitativas, considerando:
 - Dinâmica de mercado imobiliário brasileiro
@@ -12,7 +14,7 @@ Desenvolver uma **tese de investimento estruturada** sobre DIRR3 a partir de an�
 - Posicionamento competitivo no setor
 - Métricas operacionais e de valuation
 
-## 📁 Estrutura dos Arquivos
+## Estrutura dos Arquivos
 
 ### 1. Correlação Juros x Preço Ações.py
 
@@ -68,7 +70,7 @@ Real estate é fortemente correlacionado com renda média da população. Varia�
 
 ---
 
-## 🛠️ Tecnologias e Bibliotecas
+## Tecnologias e Bibliotecas
 
 Os scripts utilizam:
 - **Python 3.8+**
@@ -78,7 +80,7 @@ Os scripts utilizam:
 - **SciPy** — cálculos estatísticos (correlação, regressão)
 - **yfinance** — coleta de dados de preços históricos (quando aplicável)
 
-## 📊 Frameworks de Análise Utilizados
+## Frameworks de Análise Utilizados
 
 ### 1. Competitive Moat Analysis
 (Greenwald & Kahn, *Competition Demystified*)
@@ -93,7 +95,7 @@ Análise de rivalidade entre concorrentes, poder de barganha de fornecedores e c
 ### 4. Análise Macroeconômica
 Impacto de juros, inflação, desemprego e dinâmica de crédito imobiliário sobre a demanda por habitação e performance de Direcional.
 
-## 🎓 Contexto Educacional
+## Contexto Educacional
 
 Este repositório foi desenvolvido como parte de:
 - **Programa Trainee InFinance** (Insper)
@@ -102,13 +104,13 @@ Este repositório foi desenvolvido como parte de:
 
 O objetivo foi combinar **conhecimento de finance** (valuation, análise competitiva, macroeconômica) com **skills de programação** (Python, análise quantitativa) para desenvolver uma **tese de investimento estruturada e defensável**.
 
-## 📈 Como Executar
+## Como Executar
 
 Para executar os scripts:
 
 ```bash
 # Instalar dependências (se necessário)
-pip install pandas numpy matplotlib seaborn scipy yfinance
+pip install pandas numpy matplotlib scipy yfinance requests beautifulsoup4 selenium webdriver-manager tenacity tqdm python-bcb
 
 # Executar um script específico
 python "Correlação Juros x Preço Ações.py"
@@ -121,7 +123,7 @@ python salario_medio_2020.py
 
 > **Nota:** Alguns scripts podem exigir dados em CSV ou de APIs. Verifique as dependências internas de cada arquivo.
 
-## 📚 Referências Bibliográficas
+## Referências Bibliográficas
 
 **Frameworks e Conceitos Utilizados:**
 - Greenwald, B. & Kahn, J. *Competition Demystified* — Análise competitiva e moat
@@ -129,25 +131,19 @@ python salario_medio_2020.py
 - Porter, M. *Competitive Advantage* — Análise estrutural de indústrias
 - Graham, B. & Dodd, D. *Security Analysis* — Fundamentos de equity research
 
-## 🔗 Conexão com Objetivos de Carreira
 
-Este repositório exemplifica a **integração de Ciência da Computação com Finance**:
-- ✅ Desenvolvimento de **scripts de análise quantitativa**
-- ✅ Aplicação de **frameworks de investment** a dados reais
-- ✅ Prototipagem de **ferramentas de research** (futura automação)
-- ✅ Demonstração de **pensamento estratégico** em investimentos
 
-## 💡 Próximos Passos / Melhorias Planejadas
-
-- [ ] Integração com APIs de dados (yfinance, B3 API)
-- [ ] Automatização de coleta de dados
-- [ ] Dashboard interativo com Plotly
-- [ ] Modelo de valuation (DCF) integrado
-- [ ] Backtesting de tese de investimento
-
-## 📝 Notas Importantes
+## Notas Importantes
 
 Este repositório reflete **análise em desenvolvimento** como parte de programa educacional. Os códigos servem como **ferramentas de aprendizado** e não devem ser considerados recomendação de investimento.
+
+## English
+
+Python scripts behind an equity thesis on **Direcional Engenharia (DIRR3)**, a Brazilian homebuilder listed on
+the B3, written during the InFinance Asset Management trainee program at Insper (Q1 2026). They cover the
+correlation between interest rates and the share price, market share in São Paulo, competition, pricing and
+labor-cost data, supporting a competitive (moat), macro and valuation analysis. Educational material, not
+investment advice.
 
 ---
 
